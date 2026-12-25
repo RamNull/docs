@@ -137,3 +137,18 @@ ul.checks { list-style: none; padding-left: 0; }
 ul.checks li { padding-left: 1.6rem; position: relative; }
 ul.checks li::before { content: "✕"; position: absolute; left: .2rem; color: var(--accent); font-weight: 700; }
 ol.steps li { margin: .35rem 0; }
+
+/* Phone: the "at a glance" table becomes one small card per row */
+@media (max-width: 560px) {
+  .glance thead { display: none; }
+  .glance, .glance tbody, .glance tr, .glance td { display: block; width: 100%; }
+  .glance tr { padding: .7rem .9rem; border-bottom: 1px solid var(--line); }
+  .glance tr:last-child { border-bottom: 0; }
+  .glance td { border: 0; padding: .1rem 0; }
+  .glance td:first-child { font-weight: 600; display: inline; }
+  .glance td:nth-child(2) { display: inline; margin-left: .4rem; }
+  .glance td:nth-child(2) br, .glance td:nth-child(2) small { display: none; }
+  .glance td:nth-child(3) { margin-top: .35rem; }
+  .glance td:nth-child(3)::before { content: "Used for: "; color: var(--muted); }
+  .glance td:nth-child(4)::before { content: "If you say no: "; color: var(--muted); }
+}
