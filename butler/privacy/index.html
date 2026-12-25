@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Butler</title>
-<meta name="description" content="How the Butler app handles your data: everything stays on your phone.">
+<meta name="description" content="How the Butler app handles your data, in plain words. Everything stays on your phone.">
 <link rel="stylesheet" href="../../assets/style.css">
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
 </head>
@@ -21,92 +21,182 @@
   <h1>Privacy Policy</h1>
   <p class="meta">Last updated 25 December 2026</p>
 
-  <p class="lead">Butler is a personal app that helps you track your spending, savings, assets, health and household stock.
-  This policy explains what Butler reads, where that information is kept, and the choices you have.</p>
+  <p class="lead">Butler is a personal app that helps you keep track of your money, savings, assets, health and the things you keep at home.
+  This page explains, in plain words, what Butler looks at, why, and how you stay in control.</p>
 
   <div class="summary">
     <strong>In short</strong>
     <ul>
-      <li>Your data stays on your phone. Butler has no server of its own.</li>
-      <li>We never see, sell or share your data, and there are no ads or trackers.</li>
-      <li>Backups go only to <em>your own</em> Google Drive, and only if you choose to back up.</li>
+      <li>Everything Butler records stays on your phone. Butler has no server of its own.</li>
+      <li>Nobody else sees your data: not us, not advertisers, not anyone.</li>
+      <li>Every permission is your choice. Butler always works with things you type in yourself.</li>
+      <li>Backups, if you turn them on, go only to <em>your own</em> Google Drive.</li>
     </ul>
+  </div>
+
+  <h2 id="at-a-glance">At a glance: what's optional</h2>
+  <p>Butler asks for each permission only when you use the feature that needs it. You can say no to any of them.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Permission or data</th><th>Needed?</th><th>Used for</th><th>If you say no</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#sms">Bank SMS</a></td><td><span class="tag opt">Optional</span></td><td>Turning bank, card and UPI alerts into spend records automatically</td><td>Add spends by hand; everything else works</td></tr>
+        <tr><td><a href="#payment-notifications">Payment app notifications</a></td><td><span class="tag opt">Optional</span></td><td>Catching payments that come without an SMS</td><td>Those payments aren't picked up automatically</td></tr>
+        <tr><td><a href="#health">Health Connect</a></td><td><span class="tag opt">Optional</span></td><td>Steps, sleep, weight and other health trends</td><td>Health screens stay empty or use what you enter</td></tr>
+        <tr><td><a href="#usage">App usage access</a></td><td><span class="tag opt">Optional</span></td><td>Your screen-time on the Mind screen</td><td>Screen-time isn't shown</td></tr>
+        <tr><td><a href="#backup">Google sign-in &amp; Drive</a></td><td><span class="tag opt">Optional</span></td><td>Backing up to and restoring from your own Drive</td><td>No backup; data lives on this phone only</td></tr>
+        <tr><td><a href="#reminders">Notifications &amp; alarms</a></td><td><span class="tag opt">Optional</span></td><td>Medicine, routine, stock and backup reminders</td><td>No reminders appear</td></tr>
+        <tr><td><a href="#lock">Fingerprint / PIN lock</a></td><td><span class="tag opt">Optional</span></td><td>Locking the app</td><td>The app opens without a lock</td></tr>
+        <tr><td><a href="#internet">Internet</a></td><td><span class="tag req">Required</span><br><small>(granted by Android at install)</small></td><td>Only metal prices, barcode lookup, and Drive backup</td><td>Those three features don't work offline; the rest does</td></tr>
+      </tbody>
+    </table>
   </div>
 
   <nav class="toc" aria-label="Contents">
     <h3>Contents</h3>
     <ol>
-      <li><a href="#sms">Bank and payment SMS</a></li>
-      <li><a href="#notifications">Payment app notifications</a></li>
-      <li><a href="#health">Health data</a></li>
-      <li><a href="#backup">Google sign-in and backup</a></li>
-      <li><a href="#internet">Other internet requests</a></li>
+      <li><a href="#sms">Bank SMS</a></li>
+      <li><a href="#payment-notifications">Payment app notifications</a></li>
+      <li><a href="#health">Health Connect</a></li>
       <li><a href="#usage">App usage access</a></li>
-      <li><a href="#not">What we don't do</a></li>
-      <li><a href="#security">Security and deleting your data</a></li>
+      <li><a href="#backup">Google sign-in &amp; Drive backup</a></li>
+      <li><a href="#gold">Metal price lookup</a></li>
+      <li><a href="#food">Barcode lookup (Open Food Facts)</a></li>
+      <li><a href="#reminders">Notifications &amp; alarms</a></li>
+      <li><a href="#lock">Fingerprint / PIN lock</a></li>
+      <li><a href="#internet">Internet</a></li>
+      <li><a href="#never">What Butler never does</a></li>
+      <li><a href="#delete">Deleting your data</a></li>
       <li><a href="#children">Children</a></li>
       <li><a href="#changes">Changes to this policy</a></li>
       <li><a href="#contact">Contact</a></li>
     </ol>
   </nav>
 
-  <h2 id="sms"><span class="num">1.</span>Bank and payment SMS</h2>
-  <p>With your permission, Butler reads SMS messages on your phone to find bank, card and UPI transaction alerts
-  (amount, merchant, last digits of the account, date). This is Butler's core feature: it turns those alerts into a spending record you can tag.</p>
-  <ul>
-    <li>Only messages that look like transaction alerts are used. Personal messages are ignored and not stored.</li>
-    <li>The transactions found are stored only in Butler's database on your phone.</li>
-    <li>SMS content is never uploaded to us or to anyone else.</li>
-    <li>You can turn off the SMS permission at any time in Android Settings. Butler keeps working with manual entry.</li>
+  <section class="item" id="sms">
+    <h2><span class="num">1.</span>Bank SMS <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What it reads</dt><dd>Text messages on your phone. Butler keeps only bank, card and UPI transaction alerts: the amount, the merchant, the last digits of the account or card, and the date. Personal messages are skipped and never stored.</dd>
+      <dt>Why</dt><dd>So your spends appear on their own, ready for you to tag, instead of typing each one.</dd>
+      <dt>Where it stays</dt><dd>In Butler's database on your phone.</dd>
+      <dt>Who can see it</dt><dd>Only you. SMS content is never uploaded anywhere.</dd>
+      <dt>How to turn it off</dt><dd>Android Settings → Apps → Butler → Permissions → SMS → Don't allow. Spends you already have stay; you can keep adding new ones by hand.</dd>
+    </dl>
+  </section>
+
+  <section class="item" id="payment-notifications">
+    <h2><span class="num">2.</span>Payment app notifications <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What it reads</dt><dd>Notifications from supported payment apps (today, PhonePe). Notifications from every other app are ignored.</dd>
+      <dt>Why</dt><dd>Some payments send a notification but no SMS. This catches them.</dd>
+      <dt>Where it stays</dt><dd>As spend records on your phone.</dd>
+      <dt>Who can see it</dt><dd>Only you. Nothing is uploaded.</dd>
+      <dt>How to turn it off</dt><dd>Android Settings → Notifications → Device &amp; app notifications (or "Notification access") → Butler → off.</dd>
+    </dl>
+  </section>
+
+  <section class="item" id="health">
+    <h2><span class="num">3.</span>Health Connect <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What it reads</dt><dd>Steps, distance, active calories, exercise, sleep, weight, body fat, bone mass and basal metabolic rate, only the ones you allow.</dd>
+      <dt>Why</dt><dd>To show your health trends next to your goals.</dd>
+      <dt>Where it stays</dt><dd>On your phone, shown inside Butler only.</dd>
+      <dt>Who can see it</dt><dd>Only you. It is never uploaded, sold or used for advertising.</dd>
+      <dt>How to turn it off</dt><dd>Open the Health Connect app → App permissions → Butler, and switch off any or all items.</dd>
+    </dl>
+    <p class="note">Butler's use of information received from Health Connect follows the Health Connect Permissions policy, including the Limited Use requirements.</p>
+  </section>
+
+  <section class="item" id="usage">
+    <h2><span class="num">4.</span>App usage access <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What it reads</dt><dd>How long each app was in use on your phone. Not what you did inside those apps.</dd>
+      <dt>Why</dt><dd>To show your screen-time on Butler's Mind screen.</dd>
+      <dt>Where it stays</dt><dd>On your phone.</dd>
+      <dt>Who can see it</dt><dd>Only you.</dd>
+      <dt>How to turn it off</dt><dd>Android Settings → Apps → Special app access → Usage access → Butler → off.</dd>
+    </dl>
+  </section>
+
+  <section class="item" id="backup">
+    <h2><span class="num">5.</span>Google sign-in &amp; Drive backup <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What it uses</dt><dd>Your Google account, to save backup files (CSV) to your Google Drive and read them back when you restore. Butler uses Google's <code>drive.file</code> permission, so it can only see the files Butler itself created, never the rest of your Drive.</dd>
+      <dt>Why</dt><dd>So you don't lose your records if you change or reset your phone.</dd>
+      <dt>Where it stays</dt><dd>On your phone and in your own Google Drive.</dd>
+      <dt>Who can see it</dt><dd>You, and Google as your Drive provider. Files go straight from your phone to your Drive; we never get a copy.</dd>
+      <dt>How to turn it off</dt><dd>Sign out in Butler's Profile screen. To remove Butler's access completely: Google Account → Security → Third-party apps → Butler → Remove access.</dd>
+    </dl>
+  </section>
+
+  <section class="item" id="gold">
+    <h2><span class="num">6.</span>Metal price lookup <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What is sent</dt><dd>Only which metal and currency (for example, gold in INR) to gold-api.com, at most once a day when you open Butler. Nothing about you or what you own.</dd>
+      <dt>Why</dt><dd>To show what the gold, silver or platinum you own is worth today.</dd>
+      <dt>Where it stays</dt><dd>The price is saved on your phone.</dd>
+      <dt>Who can see it</dt><dd>gold-api.com sees a price request, like any website visit.</dd>
+      <dt>How to turn it off</dt><dd>Turn off &quot;Get the rate once a day&quot; in Butler's metal rate settings. Butler then uses the rate you type in.</dd>
+    </dl>
+  </section>
+
+  <section class="item" id="food">
+    <h2><span class="num">7.</span>Barcode lookup (Open Food Facts) <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What is sent</dt><dd>Only the barcode number of a product you scan, to Open Food Facts. Scanning uses Google's scanner, so Butler needs no camera permission.</dd>
+      <dt>Why</dt><dd>To fill in the product's name and nutrition for your home stock.</dd>
+      <dt>Where it stays</dt><dd>The product details are saved on your phone.</dd>
+      <dt>Who can see it</dt><dd>Open Food Facts sees a barcode lookup.</dd>
+      <dt>How to turn it off</dt><dd>Don't scan; add items by typing them in.</dd>
+    </dl>
+  </section>
+
+  <section class="item" id="reminders">
+    <h2><span class="num">8.</span>Notifications &amp; alarms <span class="tag opt">Optional</span></h2>
+    <dl class="facts">
+      <dt>What it uses</dt><dd>Permission to show notifications and to set reminders at exact times. Butler also re-sets your reminders after the phone restarts.</dd>
+      <dt>Why</dt><dd>Medicine and routine reminders on time, low-stock alerts, and backup notices.</dd>
+      <dt>Where it stays</dt><dd>Reminders are set on your phone only.</dd>
+      <dt>Who can see it</dt><dd>Only you.</dd>
+      <dt>How to turn it off</dt><dd>Android Settings → Apps → Butler → Notifications → off. No data is involved.</dd>
+    </dl>
+  </section>
+
+  <section class="item" id="lock">
+    <h2><span class="num">9.</span>Fingerprint / PIN lock <span class="tag opt">Optional</span></h2>
+    <p>If you turn on the app lock, Android checks your fingerprint or phone PIN. Butler never sees or stores your fingerprint or PIN; it only gets a yes or no from Android.</p>
+  </section>
+
+  <section class="item" id="internet">
+    <h2><span class="num">10.</span>Internet <span class="tag req">Required</span></h2>
+    <p>Android grants internet access when the app is installed; there's no switch for it. Butler uses it <strong>only</strong> for metal prices (section 6),
+    barcode lookup (section 7) and Google sign-in and Drive backup (section 5). Everything else, including SMS, health data and your records, works and stays offline on your phone.</p>
+  </section>
+
+  <h2 id="never">What Butler never does</h2>
+  <ul class="checks">
+    <li>Never uploads your SMS, transactions, health data or screen-time.</li>
+    <li>Never sells or shares your data, with anyone.</li>
+    <li>No ads, and no analytics or tracking tools.</li>
+    <li>No Butler account or server, so there is nothing of yours for us to access.</li>
+    <li>Never reads personal messages, or notifications from apps other than supported payment apps.</li>
   </ul>
 
-  <h2 id="notifications"><span class="num">2.</span>Payment app notifications</h2>
-  <p>If you turn on notification access, Butler reads notifications from payment apps to catch transactions that have no SMS.
-  The same rules apply: they are used only to create transaction records, kept on your phone, and never uploaded.</p>
+  <h2 id="delete">Deleting your data</h2>
+  <ol class="steps">
+    <li>On your phone: Android Settings → Apps → Butler → Storage → <strong>Clear storage</strong>, or simply uninstall Butler.</li>
+    <li>If you used backup: open Google Drive and delete Butler's backup files.</li>
+    <li>Optional: remove Butler's access in your Google Account (see section 5) and Health Connect (see section 3).</li>
+  </ol>
+  <p>That's everything. There's no copy anywhere else for us to delete.</p>
 
-  <h2 id="health"><span class="num">3.</span>Health data (Health Connect)</h2>
-  <p>If you allow it, Butler reads steps, distance, active calories, exercise, sleep, weight, body fat, bone mass and basal metabolic rate
-  from Health Connect to show your health trends. This data is shown inside the app only. It is not uploaded, sold, or used for advertising.
-  Butler's use of Health Connect data follows the Health Connect Permissions policy, including its Limited Use requirements.</p>
-
-  <h2 id="backup"><span class="num">4.</span>Google sign-in and backup to your Google Drive</h2>
-  <p>If you sign in with Google, Butler uses the <code>drive.file</code> permission to save backup files (CSV) to <em>your own</em> Google Drive
-  and to read them back when you restore. With this permission Butler can see only the files it created, nothing else in your Drive.
-  Backups go straight from your phone to your Drive; we never receive a copy.</p>
-
-  <h2 id="internet"><span class="num">5.</span>Other internet requests</h2>
-  <p>Butler contacts only these services, and sends no personal data to them:</p>
-  <div class="table-wrap">
-    <table>
-      <thead><tr><th>Service</th><th>Why</th><th>What is sent</th></tr></thead>
-      <tbody>
-        <tr><td>gold-api.com</td><td>Today's gold price, to value gold you hold</td><td>Only the metal and currency</td></tr>
-        <tr><td>Open Food Facts</td><td>Product name and nutrition when you scan a barcode</td><td>Only the barcode number</td></tr>
-        <tr><td>Google</td><td>Sign-in and Drive backup (section 4)</td><td>Your backup files, to your own Drive</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h2 id="usage"><span class="num">6.</span>App usage access</h2>
-  <p>If you grant usage access, Butler reads how long you use apps on your phone to show your screen time on the dashboard. This stays on your phone.</p>
-
-  <h2 id="not"><span class="num">7.</span>What we don't do</h2>
-  <ul>
-    <li>No ads, no analytics or tracking tools, and no selling or sharing of data.</li>
-    <li>No account on our side, so there is nothing for us to access.</li>
-  </ul>
-
-  <h2 id="security"><span class="num">8.</span>Security and deleting your data</h2>
-  <p>Your data is kept in Butler's private storage on your phone, protected by Android and, if you turn it on, by Butler's fingerprint or PIN lock.</p>
-  <p>To delete everything, clear Butler's data or uninstall the app, and delete Butler's backup files from your Google Drive.</p>
-
-  <h2 id="children"><span class="num">9.</span>Children</h2>
+  <h2 id="children">Children</h2>
   <p>Butler is not meant for children under 13.</p>
 
-  <h2 id="changes"><span class="num">10.</span>Changes to this policy</h2>
-  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  <h2 id="changes">Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date.</p>
 
-  <h2 id="contact"><span class="num">11.</span>Contact</h2>
+  <h2 id="contact">Contact</h2>
   <p>Questions about this policy? <a href="https://github.com/RamNull/docs/issues">Open an issue on this site's repository</a>.</p>
 </main>
 
