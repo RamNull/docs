@@ -28,9 +28,9 @@
     <strong>In short</strong>
     <ul>
       <li>Everything Butler records stays on your phone. Butler has no server of its own.</li>
-      <li>Nobody else sees your data: not us, not advertisers, not anyone.</li>
+      <li>It leaves your phone only if you choose: a backup to <em>your own</em> Google Drive, or sharing with family members you pick.</li>
+      <li>We never see, sell or share your data, and there are no ads or trackers.</li>
       <li>Every permission is your choice. Butler always works with things you type in yourself.</li>
-      <li>Backups, if you turn them on, go only to <em>your own</em> Google Drive.</li>
     </ul>
   </div>
 
@@ -44,7 +44,7 @@
         <tr><td><a href="#payment-notifications">Payment app notifications</a></td><td><span class="tag opt">Optional</span></td><td>Catching payments that come without an SMS</td><td>Those payments aren't picked up automatically</td></tr>
         <tr><td><a href="#health">Health Connect</a></td><td><span class="tag opt">Optional</span></td><td>Steps, sleep, weight and other health trends</td><td>Health screens stay empty or use what you enter</td></tr>
         <tr><td><a href="#usage">App usage access</a></td><td><span class="tag opt">Optional</span></td><td>Your screen-time on the Mind screen</td><td>Screen-time isn't shown</td></tr>
-        <tr><td><a href="#backup">Google sign-in &amp; Drive</a></td><td><span class="tag opt">Optional</span></td><td>Backing up to and restoring from your own Drive</td><td>No backup; data lives on this phone only</td></tr>
+        <tr><td><a href="#backup">Google sign-in &amp; Drive</a></td><td><span class="tag opt">Optional</span></td><td>Backing up to and restoring from your own Drive, and family sharing if you turn it on</td><td>No backup or sharing; data lives on this phone only</td></tr>
         <tr><td><a href="#reminders">Notifications &amp; alarms</a></td><td><span class="tag opt">Optional</span></td><td>Medicine, routine, stock and backup reminders</td><td>No reminders appear</td></tr>
         <tr><td><a href="#lock">Fingerprint / PIN lock</a></td><td><span class="tag opt">Optional</span></td><td>Locking the app</td><td>The app opens without a lock</td></tr>
         <tr><td><a href="#internet">Internet</a></td><td><span class="tag req">Required</span><br><small>(granted by Android at install)</small></td><td>Only metal prices, barcode lookup, and Drive backup</td><td>Those three features don't work offline; the rest does</td></tr>
@@ -78,8 +78,8 @@
     <dl class="facts">
       <dt>What it reads</dt><dd>Text messages on your phone. Butler keeps only bank, card and UPI transaction alerts: the amount, the merchant, the last digits of the account or card, and the date. Personal messages are skipped and never stored.</dd>
       <dt>Why</dt><dd>So your spends appear on their own, ready for you to tag, instead of typing each one.</dd>
-      <dt>Where it stays</dt><dd>In Butler's database on your phone.</dd>
-      <dt>Who can see it</dt><dd>Only you. SMS content is never uploaded anywhere.</dd>
+      <dt>Where it stays</dt><dd>In Butler's database on your phone. If you turn on backup, your spend records, including the text of each bank alert, are also saved in your own Google Drive (see section 5).</dd>
+      <dt>Who can see it</dt><dd>Only you, plus any family members you choose to share with (section 5). Butler has no server, so we never receive your messages.</dd>
       <dt>How to turn it off</dt><dd>Android Settings → Apps → Butler → Permissions → SMS → Don't allow. Spends you already have stay; you can keep adding new ones by hand.</dd>
     </dl>
   </section>
@@ -89,8 +89,8 @@
     <dl class="facts">
       <dt>What it reads</dt><dd>Notifications from supported payment apps (today, PhonePe). Notifications from every other app are ignored.</dd>
       <dt>Why</dt><dd>Some payments send a notification but no SMS. This catches them.</dd>
-      <dt>Where it stays</dt><dd>As spend records on your phone.</dd>
-      <dt>Who can see it</dt><dd>Only you. Nothing is uploaded.</dd>
+      <dt>Where it stays</dt><dd>As spend records on your phone, and in your own Drive backup if you turn it on.</dd>
+      <dt>Who can see it</dt><dd>Only you, plus any family members you choose to share with (section 5). Butler has no server.</dd>
       <dt>How to turn it off</dt><dd>Android Settings → Notifications → Device &amp; app notifications (or "Notification access") → Butler → off.</dd>
     </dl>
   </section>
@@ -100,8 +100,8 @@
     <dl class="facts">
       <dt>What it reads</dt><dd>Steps, distance, active calories, exercise, sleep, weight, body fat, bone mass and basal metabolic rate, only the ones you allow.</dd>
       <dt>Why</dt><dd>To show your health trends next to your goals.</dd>
-      <dt>Where it stays</dt><dd>On your phone, shown inside Butler only.</dd>
-      <dt>Who can see it</dt><dd>Only you. It is never uploaded, sold or used for advertising.</dd>
+      <dt>Where it stays</dt><dd>On your phone. Sleep nights are saved in Butler's sleep log, so they are included in your own Drive backup if you turn it on; other readings are only shown, not saved.</dd>
+      <dt>Who can see it</dt><dd>Only you, unless you turn on health sharing with family (section 5). It is never sold or used for advertising.</dd>
       <dt>How to turn it off</dt><dd>Open the Health Connect app → App permissions → Butler, and switch off any or all items.</dd>
     </dl>
     <p class="note">Butler's use of information received from Health Connect follows the Health Connect Permissions policy, including the Limited Use requirements.</p>
@@ -121,11 +121,13 @@
   <section class="item" id="backup">
     <h2><span class="num">5.</span>Google sign-in &amp; Drive backup <span class="tag opt">Optional</span></h2>
     <dl class="facts">
-      <dt>What it uses</dt><dd>Your Google account, to save backup files (CSV) to your Google Drive and read them back when you restore. Butler uses Google's <code>drive.file</code> permission, so it can only see the files Butler itself created, never the rest of your Drive.</dd>
+      <dt>What it uses</dt><dd>Your Google account, to save backup files to your Google Drive and read them back when you restore. Butler uses Google's <code>drive.file</code> permission, so it can only see the files Butler itself created, never the rest of your Drive.</dd>
+      <dt>What the backup holds</dt><dd>Your Butler records: spends (with the text of the bank alert or notification each came from), categories, tags, pots, assets, settings, and the health, food, mood and sleep entries you keep in Butler.</dd>
       <dt>Why</dt><dd>So you don't lose your records if you change or reset your phone.</dd>
       <dt>Where it stays</dt><dd>On your phone and in your own Google Drive.</dd>
       <dt>Who can see it</dt><dd>You, and Google as your Drive provider. Files go straight from your phone to your Drive; we never get a copy.</dd>
-      <dt>How to turn it off</dt><dd>Sign out in Butler's Profile screen. To remove Butler's access completely: Google Account → Security → Third-party apps → Butler → Remove access.</dd>
+      <dt>Family sharing</dt><dd>Off unless you turn it on. You pick the Gmail addresses; they get view-only access to a Butler file in your Drive: either your full backup or only monthly totals, as you choose. Health entries are left out unless you also turn on health sharing. You can stop sharing at any time in Butler.</dd>
+      <dt>How to turn it off</dt><dd>Turn off family sharing, then sign out in Butler's Profile screen. To remove Butler's access completely: Google Account → Security → Third-party apps → Butler → Remove access.</dd>
     </dl>
   </section>
 
@@ -170,12 +172,12 @@
   <section class="item" id="internet">
     <h2><span class="num">10.</span>Internet <span class="tag req">Required</span></h2>
     <p>Android grants internet access when the app is installed; there's no switch for it. Butler uses it <strong>only</strong> for metal prices (section 6),
-    barcode lookup (section 7) and Google sign-in and Drive backup (section 5). Everything else, including SMS, health data and your records, works and stays offline on your phone.</p>
+    barcode lookup (section 7) and Google sign-in and Drive backup (section 5). Everything else works offline, and your records leave the phone only through the backup and sharing you turn on.</p>
   </section>
 
   <h2 id="never">What Butler never does</h2>
   <ul class="checks">
-    <li>Never uploads your SMS, transactions, health data or screen-time.</li>
+    <li>Never sends your SMS, transactions, health data or screen-time to us or to anyone you haven't chosen. The only copies that leave your phone are your own Drive backup and family sharing, both off until you turn them on.</li>
     <li>Never sells or shares your data, with anyone.</li>
     <li>No ads, and no analytics or tracking tools.</li>
     <li>No Butler account or server, so there is nothing of yours for us to access.</li>
@@ -185,7 +187,7 @@
   <h2 id="delete">Deleting your data</h2>
   <ol class="steps">
     <li>On your phone: Android Settings → Apps → Butler → Storage → <strong>Clear storage</strong>, or simply uninstall Butler.</li>
-    <li>If you used backup: open Google Drive and delete Butler's backup files.</li>
+    <li>If you used backup or family sharing: turn sharing off in Butler, then open Google Drive and delete Butler's files.</li>
     <li>Optional: remove Butler's access in your Google Account (see section 5) and Health Connect (see section 3).</li>
   </ol>
   <p>That's everything. There's no copy anywhere else for us to delete.</p>
