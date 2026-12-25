@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Butler – Privacy Policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+  td, th { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left; vertical-align: top; }
+  table { border-collapse: collapse; width: 100%; }
+</style>
+</head>
+<body>
+<h1>Butler – Privacy Policy</h1>
+<p>Last updated: 25 December 2026</p>
+
+<p>Butler is a personal app that tracks your spending, savings, assets, health and household stock.
+This page explains what it reads, where that data goes, and what control you have.
+In short: <strong>your data stays on your phone. Butler has no server of its own, and we never see, sell or share your data.</strong></p>
+
+<h2>1. Bank and payment SMS</h2>
+<p>With your permission, Butler reads SMS messages on your phone to find bank, card and UPI transaction alerts
+(amount, merchant, account ending, date). This is the app's core feature: it turns those alerts into a spending record you can tag.</p>
+<ul>
+  <li>Only messages that look like transaction alerts are used. Personal messages are ignored and not stored.</li>
+  <li>Parsed transactions are stored only in the app's database on your phone.</li>
+  <li>SMS content is never uploaded to us or to anyone else.</li>
+  <li>You can revoke the SMS permission at any time in Android Settings; Butler keeps working with manual entry.</li>
+</ul>
+
+<h2>2. Payment app notifications</h2>
+<p>If you turn on notification access, Butler reads notifications from payment apps to catch transactions that have no SMS.
+The same rules apply: used only to create transaction records, kept on your phone, never uploaded.</p>
+
+<h2>3. Health data (Health Connect)</h2>
+<p>If you allow it, Butler reads steps, distance, active calories, exercise, sleep, weight, body fat, bone mass and basal metabolic rate
+from Health Connect to show your health trends. This data is shown in the app only. It is not uploaded, sold, or used for advertising,
+and its use complies with the Health Connect Permissions policy, including the Limited Use requirements.</p>
+
+<h2>4. Google sign-in and backup to your Google Drive</h2>
+<p>If you sign in with Google, Butler uses the <code>drive.file</code> permission to save backup files (CSV) to <em>your own</em> Google Drive
+and to read them back when you restore. Butler can only see files it created. The backups go straight from your phone to your Drive; we have no copy.</p>
+
+<h2>5. Other internet requests</h2>
+<table>
+  <tr><th>Service</th><th>Why</th><th>What is sent</th></tr>
+  <tr><td>gold-api.com</td><td>Today's gold price, to value gold you hold</td><td>Only the metal symbol and currency (no personal data)</td></tr>
+  <tr><td>Open Food Facts</td><td>Product name and nutrition when you scan a barcode</td><td>Only the barcode number</td></tr>
+</table>
+
+<h2>6. App usage access</h2>
+<p>If you grant usage access, Butler reads how long you use apps on your phone to show screen-time on your dashboard. This stays on your phone.</p>
+
+<h2>7. What we do not do</h2>
+<ul>
+  <li>No ads, no analytics or tracking SDKs, no selling or sharing of data.</li>
+  <li>No account on our side: there is nothing for us to access.</li>
+</ul>
+
+<h2>8. Security and deletion</h2>
+<p>Data is kept in the app's private storage, protected by Android and optionally by Butler's fingerprint/PIN lock.
+To delete everything, clear the app's data or uninstall Butler, and delete the Butler backup files from your Google Drive.</p>
+
+<h2>9. Children</h2>
+<p>Butler is not meant for children under 13.</p>
+
+<h2>10. Contact</h2>
+<p>Questions: <a href="https://github.com/RamNull/docs/issues">open an issue on this repository</a>.</p>
+</body>
+</html>
